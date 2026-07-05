@@ -11,6 +11,7 @@ A curated collection of AI agent use cases across industries, showcasing practic
 ## 📋 Table of Contents
 
 - [Introduction](#introduction)
+- [Learning Resources](#-learning-resources)
 - [Industry Usecase](#-industry-usecase-mindmap)
 - [Use Case Table](#use-case-table)
 - [Framework Wise UseCase](#framework-wise-usecases)
@@ -18,6 +19,7 @@ A curated collection of AI agent use cases across industries, showcasing practic
   - [AutoGen UseCase](#framework-name-autogen)
   - [Agno UseCase](#framework-name-agno)
   - [Langgraph UseCase](#framework-name-langgraph)
+  - [Microsoft Agent Framework UseCase](#framework-name-microsoft-agent-framework-maf)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -31,6 +33,16 @@ Artificial Intelligence (AI) agents are revolutionizing the way industries opera
 - Detailed use cases with links to open-source projects for implementation.
 
 Whether you're a developer, researcher, or business enthusiast, this repository is your go-to resource for AI agent inspiration and learning.
+
+---
+
+## 📚 Learning Resources
+
+New to building AI agents? Start with a structured course before diving into the use cases below.
+
+| Resource                        | Provider  | Description                                                                                                                                                                                                                                             | Link                                                                                                                                       |
+| -------------------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| **AI Agents for Beginners** | Microsoft | A free, 15+ lesson course covering agent fundamentals, agentic frameworks, design patterns, tool use, RAG, trustworthy agents, planning, multi-agent systems, metacognition, memory, protocols (MCP/A2A/NLWeb), security, and production deployment — built around the Microsoft Agent Framework with Python/Jupyter notebook samples. Translated into 50+ languages. | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/microsoft/ai-agents-for-beginners) |
 
 ---
 
@@ -295,6 +307,28 @@ Whether you're a developer, researcher, or business enthusiast, this repository 
 | 🧠 **Self-RAG**               | 🧠 AI / Information Retrieval | Learn to implement Self-RAG, where the system reflects on its responses and retrieves additional information if necessary, enhancing the accuracy and relevance of generated content.                                                              | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_self_rag.ipynb)                       |
 | 🧠 **Self-RAG (Local)**       | 🧠 AI / Information Retrieval | This tutorial demonstrates how to implement Self-RAG using local models and data sources, enabling offline reflection and retrieval processes.                                                                                                     | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_self_rag_local.ipynb)         |
 
+### **Framework Name**: **Microsoft Agent Framework (MAF)**
+
+> Lessons from Microsoft's [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) course
+
+| Use Case                          | Industry                       | Description                                                                                                                             | Notebook                                                                                                                                                                                         |
+| ---------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🧭 Intro to AI Agents             | 🎓 Education                    | Introduces core AI agent concepts, common agentic use cases, and guidance on when to reach for an agent versus a simple LLM call.        | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/01-intro-to-ai-agents) |
+| 🧩 Explore Agentic Frameworks     | 🛠️ Framework Comparison        | Surveys popular agentic frameworks and how to choose between them for a given project.                                                   | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/02-explore-agentic-frameworks) |
+| 🏗️ Agentic Design Patterns       | 🧠 AI / Architecture            | Covers core design patterns (reflection, tool use, planning, multi-agent) used to structure reliable agents.                             | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/03-agentic-design-patterns) |
+| 🔧 Tool Use                        | 🛠️ Tool Integration            | Teaches how agents call external tools and functions to extend their capabilities beyond text generation.                               | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/04-tool-use) |
+| 📚 Agentic RAG                    | 📚 Information Retrieval        | Builds a retrieval-augmented generation pipeline where the agent decides how and when to retrieve information.                          | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/05-agentic-rag) |
+| 🛡️ Building Trustworthy Agents   | 🛡️ Responsible AI              | Covers safety, reliability, and human-in-the-loop practices for building trustworthy agents.                                             | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/06-building-trustworthy-agents) |
+| 🗺️ Planning Design                | 🛠️ Planning & Development      | Demonstrates planning-based agent design, where an agent decomposes a goal into an executable sequence of steps.                         | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/07-planning-design) |
+| 🤝 Multi-Agent                    | 🤝 Collaboration                | Shows how multiple specialized agents coordinate and communicate to solve a complex task together.                                       | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/08-multi-agent) |
+| 🧠 Metacognition                  | 🧠 Cognitive Sciences           | Explores self-reflection and self-correction, where an agent evaluates and improves its own reasoning.                                   | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/09-metacognition) |
+| 🚀 AI Agents in Production        | 📈 Deployment & Operations      | Discusses considerations for deploying, monitoring, and operating agents reliably in production.                                        | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/10-ai-agents-production) |
+| 🔗 Agentic Protocols               | 🔗 Interoperability             | Introduces agent interoperability protocols such as MCP, A2A, and NLWeb.                                                                 | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/11-agentic-protocols) |
+| 🧵 Context Engineering            | 🧠 AI Capability                | Covers techniques for managing and optimizing what context is provided to an agent for better performance.                              | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/12-context-engineering) |
+| 🧠 Agent Memory                   | 🧠 AI Capability                | Demonstrates short-term and long-term memory management strategies so agents can retain and recall relevant information.                | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/13-agent-memory) |
+| ⚙️ Microsoft Agent Framework       | 🤖 AI Development               | Hands-on walkthrough of building agents with the Microsoft Agent Framework (MAF) and Azure AI Foundry Agent Service.                    | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/14-microsoft-agent-framework) |
+| 🌐 Browser Use                    | 🌐 Computer Use / Automation    | Builds a computer-use agent that can browse and interact with web pages to complete tasks.                                              | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/15-browser-use) |
+| 🔒 Securing AI Agents             | 🔒 Cybersecurity                | Covers security best practices for protecting agents against prompt injection and other agent-specific threats.                         | [![AI Agent Code - Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/microsoft/ai-agents-for-beginners/tree/main/18-securing-ai-agents) |
 
 
 
